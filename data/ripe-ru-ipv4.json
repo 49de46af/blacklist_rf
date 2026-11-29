@@ -384672,15 +384672,6 @@
     },
     {
         "inetnum": [
-            "90.157.94.0/24"
-        ],
-        "netname": "KABINET ROSTELECOM-MNT",
-        "descr": "Teleset-Servis Ltd. Russian Federation, Ekaterinburg",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "90.157.95.0/24"
         ],
         "netname": "KABINET ROSTELECOM-MNT",
@@ -449629,15 +449620,6 @@
     },
     {
         "inetnum": [
-            "94.125.0.0/24"
-        ],
-        "netname": "ONNET-INFRASTRUCTURE OnNet-MNT",
-        "descr": "OnNet Communications Inc.",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "82.196.68.144/30"
         ],
         "netname": "PROIZV-REMONT-MO-WAN PSTAR-MNT",
@@ -450175,15 +450157,6 @@
         "descr": "CLIENT-1259220768",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.2.0/30"
-        ],
-        "netname": "NPK-TOK-NET ONNET-MNT",
-        "descr": "NPK TOK Company",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -451862,42 +451835,6 @@
     },
     {
         "inetnum": [
-            "94.125.2.8/30"
-        ],
-        "netname": "OFTALMOOPTIKA-NET ONNET-MNT",
-        "descr": "Oftal'mooptika Holding-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.12/30"
-        ],
-        "netname": "FEYERVERK-NET ONNET-MNT",
-        "descr": "Peterburgskie-Feyerverki-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.16/30"
-        ],
-        "netname": "LABSERVICE-NET ONNET-MNT",
-        "descr": "Labservice-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.4/30"
-        ],
-        "netname": "A21-NET ONNET-MNT",
-        "descr": "A21-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "93.181.224.32/29"
         ],
         "netname": "YaroblturNet YARTEL-MNT",
@@ -452057,15 +451994,6 @@
         "descr": "CLIENT-1259294361",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.2.24/29"
-        ],
-        "netname": "ZvoniRU-Net OnNet-MNT",
-        "descr": "Zvoni.ru project network",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -452267,15 +452195,6 @@
     },
     {
         "inetnum": [
-            "94.125.2.20/30"
-        ],
-        "netname": "SV-ELEKTR-PRIB-NET ONNET-MNT",
-        "descr": "Svetlana ElektronPribor",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "212.248.61.248/30"
         ],
         "netname": "AUTOEKSIS COMSTAR-MNT",
@@ -452294,91 +452213,10 @@
     },
     {
         "inetnum": [
-            "94.125.2.32/30"
-        ],
-        "netname": "SV-SERVICE-NET ONNET-MNT",
-        "descr": "Svetlana-Service",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.36/30"
-        ],
-        "netname": "STYLE-NET ONNET-MNT",
-        "descr": "Style-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.40/30"
-        ],
-        "netname": "OSTEOPAT-NET ONNET-MNT",
-        "descr": "Evropeysky-Osteopatich-Center-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.44/30"
-        ],
-        "netname": "KORAL-NET ONNET-MNT",
-        "descr": "KorAl-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.48/30"
-        ],
-        "netname": "PL-FITNES-NET ONNET-MNT",
-        "descr": "Planeta-Fitnes-SPb-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "212.248.61.0/30"
         ],
         "netname": "ADIDAS COMSTAR-MNT",
         "descr": "OOO \"Adidas Group\"",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.52/30"
-        ],
-        "netname": "SM-SEVER-NET ONNET-MNT",
-        "descr": "SM-Sever-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.56/30"
-        ],
-        "netname": "ENJELKOM-NET ONNET-MNT",
-        "descr": "Enjelkom-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.60/30"
-        ],
-        "netname": "SZSK-NET ONNET-MNT",
-        "descr": "SZSK-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.64/30"
-        ],
-        "netname": "GRANIT-NET ONNET-MNT",
-        "descr": "Granit-NET",
         "country": "RU",
         "org": ""
     },
@@ -452397,276 +452235,6 @@
         ],
         "netname": "VLG-School20 UNICO-MNT",
         "descr": "Volgograd State School 20",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.92/30"
-        ],
-        "netname": "PORT-TEHNIKA-NET ONNET-MNT",
-        "descr": "Portativnaya-Tehnika-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.96/30"
-        ],
-        "netname": "MF-TARIF-NET ONNET-MNT",
-        "descr": "MF-Tarif-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.100/30"
-        ],
-        "netname": "Germes-NET ONNET-MNT",
-        "descr": "Germes-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.104/30"
-        ],
-        "netname": "VKL-Group-NET ONNET-MNT",
-        "descr": "VKL-Group-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.108/30"
-        ],
-        "netname": "ELEKTROZASHITA-NET ONNET-MNT",
-        "descr": "TD-Elektrozashita-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.112/29"
-        ],
-        "netname": "STROYRESURS-NET ONNET-MNT",
-        "descr": "StroyResurs-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.124/30"
-        ],
-        "netname": "Svetlana-NET ONNET-MNT",
-        "descr": "Svetlana-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.132/30"
-        ],
-        "netname": "PLASTIC-STEP-NET ONNET-MNT",
-        "descr": "Plastic-Step-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.136/30"
-        ],
-        "netname": "OVERTIME-NET ONNET-MNT",
-        "descr": "Overtime-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.140/30"
-        ],
-        "netname": "Vings-Travel-NET ONNET-MNT",
-        "descr": "Vings-Travel-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.144/30"
-        ],
-        "netname": "FACTORIAL-NET ONNET-MNT",
-        "descr": "Factorial-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.148/30"
-        ],
-        "netname": "NEVA-NET ONNET-MNT",
-        "descr": "Konditerskaya-Fabrika-Neva-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.152/30"
-        ],
-        "netname": "Golden-Chicken-NET ONNET-MNT",
-        "descr": "Golden-Chicken-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.156/30"
-        ],
-        "netname": "ARMAK-NET ONNET-MNT",
-        "descr": "ArMak-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.160/30"
-        ],
-        "netname": "SODIS-EXCLUSIVE-NET ONNET-MNT",
-        "descr": "SODIS-Exclusive-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.164/30"
-        ],
-        "netname": "ZOLOTOY-TCHIP-NET ONNET-MNT",
-        "descr": "Zalotoy-Tchiplionok-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.168/30"
-        ],
-        "netname": "Irvit-Profi-NET ONNET-MNT",
-        "descr": "Irvit-Profi-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.172/30"
-        ],
-        "netname": "STATUS-MEDIA-NET ONNET-MNT",
-        "descr": "Status-Media-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.176/30"
-        ],
-        "netname": "VASH-BUHGALTER-NET ONNET-MNT",
-        "descr": "Vash-Buhgalter-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.180/30"
-        ],
-        "netname": "LDC-SVETLANOVSKY-NET ONNET-MNT",
-        "descr": "LDC-Svetlanovsky-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.184/30"
-        ],
-        "netname": "Puzer-Ru-NET ONNET-MNT",
-        "descr": "Puzer-Ru-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.188/30"
-        ],
-        "netname": "ALEKS-NET ONNET-MNT",
-        "descr": "Aleks-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.192/30"
-        ],
-        "netname": "ALOKS-NET ONNET-MNT",
-        "descr": "Aloks-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.196/30"
-        ],
-        "netname": "NAT-SERV-COMP-NET ONNET-MNT",
-        "descr": "National-Service-Company-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.200/30"
-        ],
-        "netname": "IP-KOSHKIN-NET ONNET-MNT",
-        "descr": "IP-Koshkin-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.204/30"
-        ],
-        "netname": "ZASTAVA-NET ONNET-MNT",
-        "descr": "Zastava-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.208/30"
-        ],
-        "netname": "ARKON-NET ONNET-MNT",
-        "descr": "ArKon-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.212/30"
-        ],
-        "netname": "GRANIART-NET ONNET-MNT",
-        "descr": "GraniArt-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.216/30"
-        ],
-        "netname": "BistroStal-NET ONNET-MNT",
-        "descr": "BistroStal-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.220/30"
-        ],
-        "netname": "MAX-SECURITY-NET ONNET-MNT",
-        "descr": "Maximum-Security-NET",
         "country": "RU",
         "org": ""
     },
@@ -452699,24 +452267,6 @@
         "descr": "",
         "country": "RU",
         "org": "ORG-JT22-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.2.224/29"
-        ],
-        "netname": "SVET-MASH-NET ONNET-MNT",
-        "descr": "Svetlana-Mashinostroenie-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.232/30"
-        ],
-        "netname": "INTER-SERVICE-NET ONNET-MNT",
-        "descr": "Inter-Service-NET",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -452850,15 +452400,6 @@
         ],
         "netname": "Start-develop-Net ROSPRINT-NCC",
         "descr": "(SP002876) OAO Start develop St. Peterburg",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.236/30"
-        ],
-        "netname": "IPSuhorukova-NET ONNET-MNT",
-        "descr": "IPSuhorukova-NET",
         "country": "RU",
         "org": ""
     },
@@ -453731,15 +453272,6 @@
     },
     {
         "inetnum": [
-            "94.125.2.240/30"
-        ],
-        "netname": "EKOSYSTEM-NET ONNET-MNT",
-        "descr": "EkoSystem-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "83.69.203.24/29"
         ],
         "netname": "MASTERTEL-5107 MASTERTEL-MNT",
@@ -454226,420 +453758,6 @@
     },
     {
         "inetnum": [
-            "94.125.3.0/30"
-        ],
-        "netname": "SPb-SPO-NET ONNET-MNT",
-        "descr": "SPb-SPO-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.4/30"
-        ],
-        "netname": "Galaktika-NET ONNET-MNT",
-        "descr": "Galaktika-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.8/30"
-        ],
-        "netname": "TEHPROEKT-NET ONNET-MNT",
-        "descr": "TehProekt-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.12/30"
-        ],
-        "netname": "PromoSales-NET ONNET-MNT",
-        "descr": "PromoSales-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.16/30"
-        ],
-        "netname": "NPPPT-OCEANOS-NET ONNET-MNT",
-        "descr": "NPPPT-Oceanos-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.20/30"
-        ],
-        "netname": "MODA-BUM-NET ONNET-MNT",
-        "descr": "Moda-Bum-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.24/30"
-        ],
-        "netname": "ELCOM-NET ONNET-MNT",
-        "descr": "Elcom-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.28/30"
-        ],
-        "netname": "BAGIRA-NET ONNET-MNT",
-        "descr": "Bagira-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.32/30"
-        ],
-        "netname": "Pompea-NET ONNET-MNT",
-        "descr": "Pompea-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.36/30"
-        ],
-        "netname": "IPYakovleva-NET ONNET-MNT",
-        "descr": "IPYakovleva-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.40/30"
-        ],
-        "netname": "InterForma-NET ONNET-MNT",
-        "descr": "InterForma-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.44/30"
-        ],
-        "netname": "FERI-NET ONNET-MNT",
-        "descr": "FERI-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.48/30"
-        ],
-        "netname": "Klimentov-NET ONNET-MNT",
-        "descr": "Klimentov-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.64/30"
-        ],
-        "netname": "PO-TEHNOFLOT-NET ONNET-MNT",
-        "descr": "PO-Tehnoflot-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.68/30"
-        ],
-        "netname": "Top-Service-NET ONNET-MNT",
-        "descr": "Top-Service-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.72/30"
-        ],
-        "netname": "CP-Fateev-V-NET ONNET-MNT",
-        "descr": "CP-Fateev-V-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.76/30"
-        ],
-        "netname": "POLIMERISOLATOR-NET ONNET-MNT",
-        "descr": "PolimerIsolator-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.80/30"
-        ],
-        "netname": "VECTRA-NET ONNET-MNT",
-        "descr": "Vectra-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.84/30"
-        ],
-        "netname": "PLAST-TRADE-NET ONNET-MNT",
-        "descr": "Plast-Trade-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.88/29"
-        ],
-        "netname": "MIPS-NET ONNET-MNT",
-        "descr": "MIPS-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.96/30"
-        ],
-        "netname": "TD-Premier-NET ONNET-MNT",
-        "descr": "TD-Premier-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.100/30"
-        ],
-        "netname": "ART-LINE-NET ONNET-MNT",
-        "descr": "Art-Line-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.104/30"
-        ],
-        "netname": "OPITNY-ZAVOD-NET ONNET-MNT",
-        "descr": "OPITNY-ZAVOD-ZAO-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.108/30"
-        ],
-        "netname": "VELLE-SPB-NET ONNET-MNT",
-        "descr": "Velle-SPb-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.112/30"
-        ],
-        "netname": "NEVSKY-TEXTILNY-DOM-NET ONNET-MNT",
-        "descr": "Nevsky-Textil'ny-Dom-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.116/30"
-        ],
-        "netname": "KIP-Service-NET ONNET-MNT",
-        "descr": "KIP-Service-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.120/30"
-        ],
-        "netname": "IPPushkareva-NET ONNET-MNT",
-        "descr": "IPPushkareva-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.124/30"
-        ],
-        "netname": "ECO-TUCT-SEV-ZAP-NET ONNET-MNT",
-        "descr": "Eco-TUST-Severo-Zapad-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.132/30"
-        ],
-        "netname": "StandartStroy-NET ONNET-MNT",
-        "descr": "StandartStroy-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.136/30"
-        ],
-        "netname": "IP-KOSTENKO-NET ONNET-MNT",
-        "descr": "IP-Kostenko-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.140/30"
-        ],
-        "netname": "LEGION-NET ONNET-MNT",
-        "descr": "Legion-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.144/30"
-        ],
-        "netname": "LEGION-PRO-NET ONNET-MNT",
-        "descr": "Legion-Pro-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.148/30"
-        ],
-        "netname": "AlkoaSMZ-NET ONNET-MNT",
-        "descr": "AlkoaSMZ-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.152/30"
-        ],
-        "netname": "LARGUS-KRAN-NET ONNET-MNT",
-        "descr": "Largus-Kran-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.156/30"
-        ],
-        "netname": "OHTA-47-NET ONNET-MNT",
-        "descr": "Ohta-47-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.176/30"
-        ],
-        "netname": "Lentexprokat-NET ONNET-MNT",
-        "descr": "Lentexprokat-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.180/30"
-        ],
-        "netname": "LenTehProkat-NET ONNET-MNT",
-        "descr": "LenTehProkat-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.184/30"
-        ],
-        "netname": "OFFO-TRADE-NET ONNET-MNT",
-        "descr": "OFFO-Trade-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.188/30"
-        ],
-        "netname": "LenTehProkat-NET ONNET-MNT",
-        "descr": "LenTehProkat-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.192/30"
-        ],
-        "netname": "Eyra-NET ONNET-MNT",
-        "descr": "Eyra-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.196/30"
-        ],
-        "netname": "KAPRIZ-NET ONNET-MNT",
-        "descr": "Tur-Firma-KAPRIZ-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.200/30"
-        ],
-        "netname": "Demetra-NET ONNET-MNT",
-        "descr": "Demetra-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.204/30"
-        ],
-        "netname": "REAL-NET ONNET-MNT",
-        "descr": "Real-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.208/30"
-        ],
-        "netname": "MADLEN-TRAVEL-NET ONNET-MNT",
-        "descr": "Madlen-Travel-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.212/30"
-        ],
-        "netname": "KvartzPribor-NET ONNET-MNT",
-        "descr": "KvartzPribor-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.216/30"
-        ],
-        "netname": "PREMIER-NET ONNET-MNT",
-        "descr": "Premier-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "91.210.156.0/22"
         ],
         "netname": "Davydov-NET RIPE-NCC-END-MNT FOPDAVYDOV-MNT",
@@ -455003,33 +454121,6 @@
     },
     {
         "inetnum": [
-            "94.125.3.168/30"
-        ],
-        "netname": "TEPLOSTANDART-NET ONNET-MNT",
-        "descr": "TeploStandart-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.172/30"
-        ],
-        "netname": "LISING-MOTOR-NET ONNET-MNT",
-        "descr": "Lising-Motor-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.88/30"
-        ],
-        "netname": "FELIX-NET ONNET-MNT",
-        "descr": "Felix-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "94.25.43.128/29"
         ],
         "netname": "Pomorie ROSTELECOM-MNT",
@@ -455102,15 +454193,6 @@
     },
     {
         "inetnum": [
-            "94.125.2.80/29"
-        ],
-        "netname": "ANTRE-PLUS-NET ONNET-MNT",
-        "descr": "Antre-Plus-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "94.25.43.168/29"
         ],
         "netname": "Duma-Vldy ROSTELECOM-MNT",
@@ -455156,28 +454238,10 @@
     },
     {
         "inetnum": [
-            "94.125.3.52/30"
-        ],
-        "netname": "MEDI_RUS-NET ONNET-MNT",
-        "descr": "Medi-RUS-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "94.25.43.232/29"
         ],
         "netname": "elektron-komp ROSTELECOM-MNT",
         "descr": "JSC Rostelecom client (city Saransk) 08-16113",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.56/29"
-        ],
-        "netname": "AEROMED-NET ONNET-MNT",
-        "descr": "AeroMed-NET",
         "country": "RU",
         "org": ""
     },
@@ -455196,15 +454260,6 @@
         ],
         "netname": "YarEnergo ROSTELECOM-MNT",
         "descr": "JSC Rostelecom client (city Yaroslavl) 08-15620",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.160/29"
-        ],
-        "netname": "NII-Electromera-NET ONNET-MNT",
-        "descr": "NII-Electromera-NET",
         "country": "RU",
         "org": ""
     },
@@ -455651,28 +454706,10 @@
     },
     {
         "inetnum": [
-            "94.125.3.220/30"
-        ],
-        "netname": "MOJORDOM-NET ONNET-MNT",
-        "descr": "Majordom-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "195.210.177.32/30"
         ],
         "netname": "EsaianRG COMSTAR-MNT",
         "descr": "Esaian Ruben Genrikhovich",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.2.76/30"
-        ],
-        "netname": "SVETLANA-NET ONNET-MNT",
-        "descr": "Svetlana-NET",
         "country": "RU",
         "org": ""
     },
@@ -459012,15 +458049,6 @@
         "descr": "",
         "country": "RU",
         "org": "ORG-OM1-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.2.244/30"
-        ],
-        "netname": "MF-Tarif-NET ONNET-MNT",
-        "descr": "MF-Tarif-NET",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -468113,15 +467141,6 @@
         "descr": "CLIENT-1275059400",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.2.128/30"
-        ],
-        "netname": "VERDIKTUM-NET ONNET-MNT",
-        "descr": "VERDIKTUM-NET",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -477298,15 +476317,6 @@
         ],
         "netname": "Tangotel ROSTELECOM-MNT",
         "descr": "JSC Rostelecom Client (city Ijevsk)",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.224/30"
-        ],
-        "netname": "SMIT-NET ONNET-MNT",
-        "descr": "SMIT-NET",
         "country": "RU",
         "org": ""
     },
@@ -516084,15 +515094,6 @@
     },
     {
         "inetnum": [
-            "94.31.161.0/24"
-        ],
-        "netname": "KABINET ROSTELECOM-MNT",
-        "descr": "Teleset-Servis Ltd. Russian Federation, Ekaterinburg",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "94.31.162.0/23"
         ],
         "netname": "KABINET ROSTELECOM-MNT",
@@ -516130,15 +515131,6 @@
     {
         "inetnum": [
             "94.31.170.0/24"
-        ],
-        "netname": "KABINET ROSTELECOM-MNT",
-        "descr": "Teleset-Servis Ltd. Russian Federation, Ekaterinburg",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.31.172.0/24"
         ],
         "netname": "KABINET ROSTELECOM-MNT",
         "descr": "Teleset-Servis Ltd. Russian Federation, Ekaterinburg",
@@ -639747,7 +638739,7 @@
             "194.190.169.0/24"
         ],
         "netname": "WM-AGENCY ROSNIIROS-MNT",
-        "descr": "Webmaster Agency Ltd Konakovsky proezd, 7-249 125565 Moscow Russia",
+        "descr": "Webmaster Agency Ltd Leningradskoye Highway, 36/2 125212 Moscow Russia",
         "country": "RU",
         "org": "ORG-WM4-RIPE"
     },
@@ -719220,7 +718212,7 @@
         "inetnum": [
             "193.47.146.0/24"
         ],
-        "netname": "GOSNIIAS-NET RIPE-NCC-END-MNT NAUKANET-MNT",
+        "netname": "GOSNIIAS-NET RIPE-NCC-END-MNT MTU-NOC",
         "descr": "",
         "country": "RU",
         "org": "ORG-GA243-RIPE"
@@ -782389,93 +781381,12 @@
     },
     {
         "inetnum": [
-            "94.125.3.228/30"
-        ],
-        "netname": "HRUStAL-SP-NET ONNET-MNT",
-        "descr": "Hrustal-SP-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "81.13.0.248/30"
         ],
         "netname": "CLIENT-1274988984 MNT-CREDO-TELECOM",
         "descr": "CLIENT-1274988984",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.3.232/30"
-        ],
-        "netname": "LBK-Avto-NET ONNET-MNT",
-        "descr": "LBK-Avto-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.236/30"
-        ],
-        "netname": "OlitPAK-NET ONNET-MNT",
-        "descr": "OlitPAK-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.240/30"
-        ],
-        "netname": "KvartzPribor-NET ONNET-MNT",
-        "descr": "KvartzPribor-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.244/30"
-        ],
-        "netname": "Spb-Verdikt-NET ONNET-MNT",
-        "descr": "Spb-Verdikt-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.3.252/30"
-        ],
-        "netname": "SK-Vertikal-NET ONNET-MNT",
-        "descr": "SK-Vertikal-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.0/29"
-        ],
-        "netname": "ClinikaPozvonochnika-NET ONNET-MNT",
-        "descr": "ClinikaPozvonochnika-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.8/30"
-        ],
-        "netname": "PetraBeltService-NET ONNET-MNT",
-        "descr": "PetraBeltService-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.12/30"
-        ],
-        "netname": "TSEPiKS-NET ONNET-MNT",
-        "descr": "TSEPiKS-NET",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -782488,15 +781399,6 @@
     },
     {
         "inetnum": [
-            "94.125.4.16/30"
-        ],
-        "netname": "AJ-Holding-NET ONNET-MNT",
-        "descr": "AJ-Holding-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "78.107.8.80/28"
         ],
         "netname": "CORBINA-NOVIJVEK RU-CORBINA-MNT",
@@ -782506,100 +781408,10 @@
     },
     {
         "inetnum": [
-            "94.125.4.20/30"
-        ],
-        "netname": "TK-Spika-NET ONNET-MNT",
-        "descr": "TK-Spika-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.32/30"
-        ],
-        "netname": "PKF-Neva-Plus-NET ONNET-MNT",
-        "descr": "PKF-Neva-Plus-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.40/30"
-        ],
-        "netname": "GMSC-NET ONNET-MNT",
-        "descr": "GMSC-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.44/30"
-        ],
-        "netname": "Motors-Bots-NET ONNET-MNT",
-        "descr": "Motors-Bots-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.48/30"
-        ],
-        "netname": "RusDivo-NET ONNET-MNT",
-        "descr": "RusDivo-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.52/30"
-        ],
-        "netname": "KPS-Svetlana-NET ONNET-MNT",
-        "descr": "KPS-Svetlana-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.56/30"
-        ],
-        "netname": "SAM-Master-NET ONNET-MNT",
-        "descr": "SAM-Master-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "212.48.140.212/30"
         ],
         "netname": "GRANDTS-NET TI-MNT",
         "descr": "Network of Grand Taers LTD",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.60/30"
-        ],
-        "netname": "NSK-NET ONNET-MNT",
-        "descr": "NSK-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.68/30"
-        ],
-        "netname": "TD-Diamant-NET ONNET-MNT",
-        "descr": "TD-Diamant-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.80/30"
-        ],
-        "netname": "PetroMedSnab-NET ONNET-MNT",
-        "descr": "PetroMedSnab-NET",
         "country": "RU",
         "org": ""
     },
@@ -782641,42 +781453,6 @@
     },
     {
         "inetnum": [
-            "94.125.4.104/30"
-        ],
-        "netname": "SkyLux-NET ONNET-MNT",
-        "descr": "SkyLux-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.108/30"
-        ],
-        "netname": "Loza-NET ONNET-MNT",
-        "descr": "Loza-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.112/30"
-        ],
-        "netname": "IP-Pershin-NET ONNET-MNT",
-        "descr": "IP-Pershin-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.116/30"
-        ],
-        "netname": "EI_AELIT-NET ONNET-MNT",
-        "descr": "EI_AELIT-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "212.48.142.16/29"
         ],
         "netname": "SPRINTEX-NET TI-MNT",
@@ -782695,120 +781471,12 @@
     },
     {
         "inetnum": [
-            "94.125.4.120/30"
-        ],
-        "netname": "PetraBeltService-NET ONNET-MNT",
-        "descr": "PetraBeltService-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.124/30"
-        ],
-        "netname": "AquaFotoStudia-NET ONNET-MNT",
-        "descr": "AquaFotoStudia-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.128/30"
-        ],
-        "netname": "EI_AELIT-NET ONNET-MNT",
-        "descr": "EI_AELIT-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.132/30"
-        ],
-        "netname": "Kunjut-NET ONNET-MNT",
-        "descr": "Kunjut-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.136/30"
-        ],
-        "netname": "IgroMax-NET ONNET-MNT",
-        "descr": "IgroMax-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.140/30"
-        ],
-        "netname": "MAK-NET ONNET-MNT",
-        "descr": "MAK-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.144/30"
-        ],
-        "netname": "BieffRussia-NET ONNET-MNT",
-        "descr": "BieffRussia-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.148/30"
-        ],
-        "netname": "Arti-NET ONNET-MNT",
-        "descr": "Arti-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.152/29"
-        ],
-        "netname": "Terminal-NET ONNET-MNT",
-        "descr": "Terminal-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.160/30"
-        ],
-        "netname": "Volta-NET ONNET-MNT",
-        "descr": "Volta-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.4.168/29"
-        ],
-        "netname": "FAST-NET ONNET-MNT",
-        "descr": "FAST-NET",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "192.162.249.0/24"
         ],
         "netname": "AKRIKHIN-NET RIPE-NCC-END-MNT ROSPRINT-NCC AKRIKHIN-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-JPC1-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.4.176/29"
-        ],
-        "netname": "Paradise-NET ONNET-MNT",
-        "descr": "Paradise-NET",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -782827,15 +781495,6 @@
         "descr": "CLIENT-1275225162",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.2.252/30"
-        ],
-        "netname": "Kreyt-NET ONNET-MNT",
-        "descr": "Kreyt-NET",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -784127,24 +782786,6 @@
         "descr": "CLIENT-1275382719",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "94.125.1.0/24"
-        ],
-        "netname": "ONNET-SPBCLOUD-NET ONNET-MNT",
-        "descr": "OnNet Cloud Infrastructure",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "94.125.7.0/24"
-        ],
-        "netname": "ONNET-MIRAN-NET ONNET-MNT",
-        "descr": "OnNet Cloud Infrastructure",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -811091,7 +809732,7 @@
         "inetnum": [
             "91.226.48.0/23"
         ],
-        "netname": "FESCO-NET RIPE-NCC-END-MNT SENSYS-MNT FESCO-MNT",
+        "netname": "FESCO-NET RIPE-NCC-END-MNT FESCO-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-FA382-RIPE"
@@ -892104,15 +890745,6 @@
     },
     {
         "inetnum": [
-            "109.62.255.0/24"
-        ],
-        "netname": "RU-M-PLUS ROSTELECOM-MNT",
-        "descr": "JSC \"M+\"",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "37.221.201.196/30"
         ],
         "netname": "UTILIZATSIA-LAN OBIT-MNT",
@@ -915819,8 +914451,8 @@
         "inetnum": [
             "81.211.59.112/29"
         ],
-        "netname": "RU-SOVINTEL-MSK-GaZeTaMeTRo-NET SOVINTEL-MNT",
-        "descr": "125040 Russia Moscow, ZC- 8690515 5-ya Yamskogo polya, 7/2, KL- 3904732 Gazeta Metro JSC, http://www.metronews.ru",
+        "netname": "RU-SOVINTEL-MSK-GAR-NET SOVINTEL-MNT",
+        "descr": "125040 Russia Moscow, ZC-22589853 Lesnaya, 20, KL-7088432",
         "country": "RU",
         "org": ""
     },
@@ -1049455,15 +1048087,6 @@
     },
     {
         "inetnum": [
-            "94.125.6.0/24"
-        ],
-        "netname": "ONNET-MSKCLOUD-NET ONNET-MNT",
-        "descr": "Moscow OnNet Infrastructure",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "217.28.217.208/29"
         ],
         "netname": "KUZNETCOV2-NET JSC-TELENET-MNT",
@@ -1135590,15 +1134213,6 @@
         ],
         "netname": "BSS-LAN PSTAR-MNT",
         "descr": "BSS St.Petersburg JSC PeterStar",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "195.151.30.224/27"
-        ],
-        "netname": "CIT-NET ROSPRINT-NCC",
-        "descr": "(#0020768) CIT, Ekaterinburg",
         "country": "RU",
         "org": ""
     },
@@ -1268748,15 +1267362,6 @@
     },
     {
         "inetnum": [
-            "91.196.137.0/24"
-        ],
-        "netname": "TTK-CUSTOMERS HTC-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "213.79.84.176/30"
         ],
         "netname": "COMCOR-B2B-Clients AS8732-MNT",
@@ -1309043,24 +1307648,6 @@
         ],
         "netname": "VOL-MAURINO-LAN PSTAR-MNT",
         "descr": "VOL Maurino 6212103648 St.Petersburg JSC PeterStar",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "176.119.218.0/25"
-        ],
-        "netname": "E-PUBLISH-NET mnt-ru-e-publish-1",
-        "descr": "",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "176.119.218.128/25"
-        ],
-        "netname": "E-PUBLISH-NET mnt-ru-e-publish-1",
-        "descr": "",
         "country": "RU",
         "org": ""
     },
@@ -1376932,8 +1375519,8 @@
         "inetnum": [
             "195.19.92.0/24"
         ],
-        "netname": "QWARTA ROSNIIROS-MNT",
-        "descr": "QWARTA LLC",
+        "netname": "ArtelNA ROSNIIROS-MNT",
+        "descr": "",
         "country": "RU",
         "org": "ORG-QL19-RIPE"
     },
@@ -1382286,7 +1380873,7 @@
         "inetnum": [
             "91.218.176.0/22"
         ],
-        "netname": "KZ-IGRA-SERVICE ru-igra-service-1-mnt RIPE-NCC-END-MNT",
+        "netname": "KZ-IGRA-SERVICE ru-igra-service-1-mnt RIPE-NCC-END-MNT WST-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-IL373-RIPE"
@@ -1385286,6 +1383873,15 @@
     },
     {
         "inetnum": [
+            "45.87.152.0/22"
+        ],
+        "netname": "RU-FIRSTDC-20190614 RIPE-NCC-HM-MNT FIRSTDC-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-PTL30-RIPE"
+    },
+    {
+        "inetnum": [
             "45.148.244.0/22"
         ],
         "netname": "RU-FIRSTDC-20190903 RIPE-NCC-HM-MNT FIRSTDC-MNT",
@@ -1385898,24 +1384494,6 @@
     },
     {
         "inetnum": [
-            "193.43.146.0/23"
-        ],
-        "netname": "RU-FIRSTDC-20191009 RIPE-NCC-HM-MNT FIRSTDC-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-PTL30-RIPE"
-    },
-    {
-        "inetnum": [
-            "45.8.144.0/22"
-        ],
-        "netname": "RU-FIRSTDC-20190415 RIPE-NCC-HM-MNT FIRSTDC-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-PTL30-RIPE"
-    },
-    {
-        "inetnum": [
             "45.67.32.0/22"
         ],
         "netname": "RU-FIRSTDC-20190215 RIPE-NCC-HM-MNT FIRSTDC-MNT",
@@ -1385925,18 +1384503,18 @@
     },
     {
         "inetnum": [
-            "45.130.168.0/22"
+            "92.119.200.0/22"
         ],
-        "netname": "RU-FIRSTDC-20190718 RIPE-NCC-HM-MNT FIRSTDC-MNT",
+        "netname": "RU-FIRSTDC-20190312 RIPE-NCC-HM-MNT FIRSTDC-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-PTL30-RIPE"
     },
     {
         "inetnum": [
-            "45.159.248.0/22"
+            "141.98.168.0/22"
         ],
-        "netname": "RU-FIRSTDC-20191002 RIPE-NCC-HM-MNT FIRSTDC-MNT",
+        "netname": "RU-FIRSTDC-20190115 RIPE-NCC-HM-MNT FIRSTDC-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-PTL30-RIPE"
@@ -1386466,15 +1385044,6 @@
     {
         "inetnum": [
             "194.116.190.0/23"
-        ],
-        "netname": "RU-FIRSTDC-20191030 RIPE-NCC-HM-MNT FIRSTDC-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-PTL30-RIPE"
-    },
-    {
-        "inetnum": [
-            "194.116.172.0/23"
         ],
         "netname": "RU-FIRSTDC-20191030 RIPE-NCC-HM-MNT FIRSTDC-MNT",
         "descr": "",
@@ -1412101,7 +1410670,7 @@
         "inetnum": [
             "193.176.156.0/24"
         ],
-        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1",
+        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1 ru-di-di-1-mnt",
         "descr": "",
         "country": "RU",
         "org": ""
@@ -1418292,7 +1416861,7 @@
         "netname": "Lease LocalNCC-mnt",
         "descr": "",
         "country": "RU",
-        "org": "ORG-VEY1-RIPE"
+        "org": "ORG-GM286-RIPE"
     },
     {
         "inetnum": [
@@ -1420379,6 +1418948,31 @@
         "descr": "",
         "country": "RU",
         "org": "ORG-TIL25-RIPE"
+    },
+    {
+        "inetnum": [
+            "31.24.251.255/32"
+        ],
+        "netname": "RU-BITWEB-20221027 IP-RIPE",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-BL312-RIPE"
+    },
+    {
+        "inetnum": [
+            "31.24.251.0/25",
+            "31.24.251.128/26",
+            "31.24.251.192/27",
+            "31.24.251.224/28",
+            "31.24.251.240/29",
+            "31.24.251.248/30",
+            "31.24.251.252/31",
+            "31.24.251.254/32"
+        ],
+        "netname": "RU-BITWEB-20221027 IP-RIPE",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-BL312-RIPE"
     },
     {
         "inetnum": [
@@ -1428985,7 +1427579,7 @@
             "195.208.100.0/24"
         ],
         "netname": "WM-AGENCY ROSNIIROS-MNT",
-        "descr": "Webmaster Agency Ltd Konakovsky proezd, 7-249 125565 Moscow Russia",
+        "descr": "Webmaster Agency Ltd Leningradskoye Highway, 36/2 125212 Moscow Russia",
         "country": "RU",
         "org": "ORG-WM4-RIPE"
     },
@@ -1435793,15 +1434387,6 @@
     },
     {
         "inetnum": [
-            "45.93.62.0/23"
-        ],
-        "netname": "VIVA QWARTA-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-QL19-RIPE"
-    },
-    {
-        "inetnum": [
             "82.200.5.16/29"
         ],
         "netname": "Sibkabel ZSTTK-MNT",
@@ -1441846,6 +1440431,15 @@
             "92.51.40.0/21"
         ],
         "netname": "RU-PERMTELECOM ru-permtelecom-1-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "92.51.40.0/22"
+        ],
+        "netname": "RU-PERMTELECOM am-vds",
         "descr": "",
         "country": "RU",
         "org": ""
@@ -1456007,15 +1454601,6 @@
     },
     {
         "inetnum": [
-            "193.232.53.0/24"
-        ],
-        "netname": "Millida ROSNIIROS-MNT",
-        "descr": "Millida",
-        "country": "RU",
-        "org": "ORG-KA1156-RIPE"
-    },
-    {
-        "inetnum": [
             "178.208.146.144/30"
         ],
         "netname": "COMCOR-B2B-Clients AS8732-MNT",
@@ -1459675,6 +1458260,15 @@
             "5.1.41.0/24"
         ],
         "netname": "RU-FIRSTDC-20210728 RIPE-NCC-HM-MNT FIRSTDC-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-PTL30-RIPE"
+    },
+    {
+        "inetnum": [
+            "185.212.117.0/24"
+        ],
+        "netname": "RU-FIRSTDC-20210907 RIPE-NCC-HM-MNT FIRSTDC-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-PTL30-RIPE"
@@ -1468254,15 +1466848,6 @@
     },
     {
         "inetnum": [
-            "91.197.183.0/24"
-        ],
-        "netname": "RU-NAUKANET NAUKANET-MNT RIPE-NCC-END-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-NA41-RIPE"
-    },
-    {
-        "inetnum": [
             "212.248.47.224/29"
         ],
         "netname": "FROSTMONTAZH MTU-NOC",
@@ -1472883,7 +1471468,7 @@
         "inetnum": [
             "91.221.164.0/23"
         ],
-        "netname": "RU-SERVISPAIP SERVICEPIPE-MNT RIPE-NCC-END-MNT",
+        "netname": "RU-SERVISPIPE SERVICEPIPE-MNT RIPE-NCC-END-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-SL617-RIPE"
@@ -1491229,15 +1489814,6 @@
     },
     {
         "inetnum": [
-            "178.248.235.146/32"
-        ],
-        "netname": "QRATOR-15158 HLL2-MNT HLL3-MNT",
-        "descr": "AO <<ROSBIZNESKONSALTING>> 117393, gorod Moskva, ulica Profsouznaa, dom 78, stroenie 1, etaz 9, pom III, kom 50",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "178.248.234.148/32"
         ],
         "netname": "QRATOR-15159 HLL2-MNT HLL3-MNT",
@@ -1494298,15 +1492874,6 @@
     },
     {
         "inetnum": [
-            "185.65.148.126/32"
-        ],
-        "netname": "QRATOR-17556 HLL2-MNT HLL3-MNT",
-        "descr": "OOO <<Amaama Avto>>",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "178.248.234.107/32"
         ],
         "netname": "QRATOR-17558 HLL2-MNT HLL3-MNT",
@@ -1494500,15 +1493067,6 @@
         ],
         "netname": "QRATOR-17738 HLL2-MNT HLL3-MNT",
         "descr": "Jet Infosystems Moscow 127015, Russia, 14 1 Bolshaya Novodmitrovskaya",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "178.248.236.217/32"
-        ],
-        "netname": "QRATOR-17742 HLL2-MNT HLL3-MNT",
-        "descr": "OOO \"Bank 131\" 420012, Rossijskaa Federacia, Respublika Tatarstan, gorod Kazan', ulica Nekrasova, dom 38",
         "country": "RU",
         "org": ""
     },
@@ -1502748,6 +1501306,15 @@
         "descr": "Obshchestvo s ogranichennoy otvetstvennostyu ITtoBusness Moscow, Academician Anokhin, 38, 1",
         "country": "RU",
         "org": ""
+    },
+    {
+        "inetnum": [
+            "31.24.251.0/24"
+        ],
+        "netname": "HK-NEXT-20220629 TELECOM-MNT RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NL608-RIPE"
     },
     {
         "inetnum": [
@@ -1514419,7 +1512986,7 @@
         "inetnum": [
             "193.242.105.0/25"
         ],
-        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1",
+        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1 ru-di-di-1-mnt",
         "descr": "",
         "country": "RU",
         "org": ""
@@ -1514428,7 +1512995,7 @@
         "inetnum": [
             "193.242.105.128/25"
         ],
-        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1",
+        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1 ru-di-di-1-mnt",
         "descr": "",
         "country": "RU",
         "org": ""
@@ -1519557,7 +1518124,7 @@
         "inetnum": [
             "46.148.208.0/20"
         ],
-        "netname": "RU-IGRA-SERVICE ru-igra-service-1-mnt RIPE-NCC-END-MNT",
+        "netname": "RU-IGRA-SERVICE ru-igra-service-1-mnt RIPE-NCC-END-MNT WST-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-IL373-RIPE"
@@ -1528368,10 +1526935,10 @@
         "inetnum": [
             "45.152.196.0/24"
         ],
-        "netname": "LOCALNCC-Lease LocalNCC-mnt",
+        "netname": "Bayanova-Lease LocalNCC-mnt",
         "descr": "",
         "country": "RU",
-        "org": "ORG-LNL43-RIPE"
+        "org": "ORG-BEA84-RIPE"
     },
     {
         "inetnum": [
@@ -1543796,15 +1542363,6 @@
     },
     {
         "inetnum": [
-            "170.168.11.0/24"
-        ],
-        "netname": "RU-NETONE-20250718 IP-RIPE",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-NRC2-RIPE"
-    },
-    {
-        "inetnum": [
             "89.175.56.144/29"
         ],
         "netname": "Metrogiprotrans MTU-NOC",
@@ -1545299,6 +1543857,15 @@
         "descr": "",
         "country": "RU",
         "org": "ORG-BL131-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.133.235.0/24"
+        ],
+        "netname": "AE-IX-20190725 P-MNT RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-IF47-RIPE"
     },
     {
         "inetnum": [
@@ -1553965,15 +1552532,6 @@
     },
     {
         "inetnum": [
-            "195.151.32.224/29"
-        ],
-        "netname": "RU-CIT-NET ROSPRINT-NCC",
-        "descr": "(0020768) CIT LLC",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "79.135.237.0/24"
         ],
         "netname": "ROSTELECOM_NETS ROSTELECOM-MNT",
@@ -1557405,10 +1555963,10 @@
         "inetnum": [
             "85.142.146.0/24"
         ],
-        "netname": "Stacktel CMFT-MNT",
-        "descr": "",
+        "netname": "YOUONLINE-NET CMFT-MNT",
+        "descr": "ISP \"You Online\"",
         "country": "RU",
-        "org": "ORG-SL1379-RIPE"
+        "org": "ORG-OL93-RIPE"
     },
     {
         "inetnum": [
@@ -1564664,7 +1563222,7 @@
         "inetnum": [
             "94.232.40.0/21"
         ],
-        "netname": "RocketCloud DMPN-MNT RIPE-NCC-END-MNT",
+        "netname": "RocketCloud DMPN-MNT RIPE-NCC-END-MNT POLYUS-MNT",
         "descr": "RocketCloud.ru",
         "country": "RU",
         "org": "ORG-AB403-RIPE"
@@ -1568751,24 +1567309,6 @@
         "descr": "FEDERAL STATE UNITARY ENTERPRISE \"SCIENTIFIC AND TECHNICAL CENTRE OF THE DEFENSE COMPLEX \"COMPAS\"",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "45.86.45.0/24"
-        ],
-        "netname": "Elsikora NETWORK-SUPPORT-MNT",
-        "descr": "AWS",
-        "country": "RU",
-        "org": "ORG-EGL36-RIPE"
-    },
-    {
-        "inetnum": [
-            "45.86.46.0/24"
-        ],
-        "netname": "CloudGoldLimitada NETWORK-SUPPORT-MNT",
-        "descr": "AWS",
-        "country": "RU",
-        "org": "ORG-EGL36-RIPE"
     },
     {
         "inetnum": [
@@ -1579117,15 +1577657,6 @@
     },
     {
         "inetnum": [
-            "207.89.16.0/24"
-        ],
-        "netname": "RU-CTA42 LocalNCC-mnt",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-CTA42-RIPE"
-    },
-    {
-        "inetnum": [
             "157.22.254.0/24"
         ],
         "netname": "RU-CRPT IPADDRESS-RU RIPE-NCC-END-MNT",
@@ -1582009,7 +1580540,7 @@
             "77.83.152.0/22"
         ],
         "netname": "RU-HI-LINK-20181213 ru-hi-link-1-mnt RIPE-NCC-HM-MNT",
-        "descr": "",
+        "descr": "BaikalWestCom",
         "country": "RU",
         "org": "ORG-HL162-RIPE"
     },
@@ -1586024,7 +1584555,7 @@
         "inetnum": [
             "193.135.13.0/25"
         ],
-        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1",
+        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1 ru-di-di-1-mnt",
         "descr": "",
         "country": "RU",
         "org": ""
@@ -1586033,7 +1584564,7 @@
         "inetnum": [
             "193.135.13.128/25"
         ],
-        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1",
+        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1 ru-di-di-1-mnt",
         "descr": "",
         "country": "RU",
         "org": ""
@@ -1586051,7 +1584582,7 @@
         "inetnum": [
             "195.18.26.128/25"
         ],
-        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1",
+        "netname": "Digital-Dialogue-Net mnt-ru-igkh-1 ru-di-di-1-mnt",
         "descr": "",
         "country": "RU",
         "org": ""
@@ -1590947,6 +1589478,15 @@
         "descr": "Federal Budgetary Institution \"State Institute of Medicines and Good Practices\"",
         "country": "RU",
         "org": ""
+    },
+    {
+        "inetnum": [
+            "188.130.231.0/24"
+        ],
+        "netname": "Izitell-Cloud MNT-NETART",
+        "descr": "Izitell Cloud - FZCO",
+        "country": "RU",
+        "org": "ORG-ICF5-RIPE"
     },
     {
         "inetnum": [
@@ -1599597,8 +1598137,8 @@
         "inetnum": [
             "194.186.183.96/27"
         ],
-        "netname": "RU-BeeLine-NSK-Dudoladov-NET SOVINTEL-MNT",
-        "descr": "630088 Russia Novosibirsk, ZC-22347687 Sibiryakov-Gvardeytsev, 51/5, KL-7013752 IP Dudoladov, http://wwww.",
+        "netname": "RU-BeeLine-VLG-National-Standard-Bank-NET SOVINTEL-MNT",
+        "descr": "401441 Russia Volgograd, ZC-22609432 Gagaryna, 7, KL-6204837 National Standard Bank LLC, http://www.",
         "country": "RU",
         "org": ""
     },
@@ -1604314,15 +1602854,6 @@
     },
     {
         "inetnum": [
-            "94.249.158.0/24"
-        ],
-        "netname": "noezIplease GHOSTNET-MNT",
-        "descr": "noezIplease",
-        "country": "RU",
-        "org": "ORG-GG3-RIPE"
-    },
-    {
-        "inetnum": [
             "92.255.29.0/24"
         ],
         "netname": "SELECTEL-NET MNT-SELECTEL",
@@ -1604536,15 +1603067,6 @@
         "descr": "",
         "country": "RU",
         "org": "ORG-FL196-RIPE"
-    },
-    {
-        "inetnum": [
-            "82.198.0.0/20"
-        ],
-        "netname": "RU-SATGATE-20031114 RIPE-NCC-HM-MNT SATGATE-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-SN6-RIPE"
     },
     {
         "inetnum": [
@@ -1610181,15 +1608703,6 @@
     },
     {
         "inetnum": [
-            "201.8.88.0/24"
-        ],
-        "netname": "antiddospw interlir-mnt",
-        "descr": "Russian DDoS Mitigation Network",
-        "country": "RU",
-        "org": "ORG-AEN3-RIPE"
-    },
-    {
-        "inetnum": [
             "37.235.244.0/24"
         ],
         "netname": "Customer interlir-mnt",
@@ -1610886,7 +1609399,7 @@
         "inetnum": [
             "185.96.36.0/24"
         ],
-        "netname": "proxy6-net37 proxy-six-mnt",
+        "netname": "proxy6-net37 proxy-six-mnt INETTECH-MNT",
         "descr": "",
         "country": "RU",
         "org": "ORG-LT104-RIPE"
@@ -1611343,15 +1609856,6 @@
     },
     {
         "inetnum": [
-            "168.113.160.0/23"
-        ],
-        "netname": "RU-AZNET lir-ru-techrush-1-MNT RIPE-NCC-END-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-AZ78-RIPE"
-    },
-    {
-        "inetnum": [
             "194.60.247.0/24"
         ],
         "netname": "ORG-MV108-RIPE ITSAT-MNT RIPE-NCC-END-MNT",
@@ -1611578,6 +1610082,24 @@
     {
         "inetnum": [
             "83.141.70.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt LocalNCC-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "83.141.78.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt LocalNCC-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "83.141.79.0/24"
         ],
         "netname": "NetCrafters netcrafters-mnt LocalNCC-mnt",
         "descr": "",
@@ -1612334,24 +1610856,6 @@
     },
     {
         "inetnum": [
-            "9.247.217.0/24"
-        ],
-        "netname": "WOLLE-DEVELOPMENT-LIMITED interlir-mnt",
-        "descr": "-----BEGIN TOKEN-----e59f2304babf8eb5198ecf8e8d03cc77dece5a8caa0899581d337e3b8f9a107876e28c9eac7d199db9c9f649c8606b5d3cc247d02cdb0f0a783a59d52b3adce9-----END TOKEN-----",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "163.245.63.0/24"
-        ],
-        "netname": "WOLLE-DEVELOPMENT-LIMITED interlir-mnt",
-        "descr": "-----BEGIN TOKEN-----e59f2304babf8eb5198ecf8e8d03cc77dece5a8caa0899581d337e3b8f9a107876e28c9eac7d199db9c9f649c8606b5d3cc247d02cdb0f0a783a59d52b3adce9-----END TOKEN-----",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "48.103.130.0/24"
         ],
         "netname": "WOLLE-DEVELOPMENT-LIMITED interlir-mnt",
@@ -1612466,15 +1610970,6 @@
         "descr": "fatmetal.ru",
         "country": "RU",
         "org": "ORG-ONTE1-RIPE"
-    },
-    {
-        "inetnum": [
-            "153.79.180.0/23"
-        ],
-        "netname": "RU-ESCROWTELECOM-19910923 RIPE-NCC-END-MNT IP-NOC-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-LT200-RIPE"
     },
     {
         "inetnum": [
@@ -1614766,7 +1613261,7 @@
         "inetnum": [
             "78.137.109.0/24"
         ],
-        "netname": "MCHOST-NET FT-MNT",
+        "netname": "EUROBYTE-NET FT-MNT",
         "descr": "",
         "country": "RU",
         "org": ""
@@ -1615151,15 +1613646,6 @@
     },
     {
         "inetnum": [
-            "159.200.80.0/20"
-        ],
-        "netname": "ESCROWTELECOM IP-NOC-MNT RIPE-NCC-LEGACY-MNT",
-        "descr": "",
-        "country": "RU",
-        "org": "ORG-LT200-RIPE"
-    },
-    {
-        "inetnum": [
             "194.85.180.0/23"
         ],
         "netname": "VLADINFO ROSNIIROS-MNT",
@@ -1615275,6 +1613761,1213 @@
         ],
         "netname": "LARUS-MEDIA-GROUP hk-larus-1-mnt",
         "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "185.228.74.0/24"
+        ],
+        "netname": "SPB-NET intermanaged",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "90.157.94.0/24"
+        ],
+        "netname": "MIRALOGIC-NET ROSTELECOM-MNT EXTRIM-MNT",
+        "descr": "LLC KOMTEHCENTR FTTB Customers Yekaterinburg, Russian Federation",
+        "country": "RU",
+        "org": "ORG-EP3-RIPE"
+    },
+    {
+        "inetnum": [
+            "94.31.161.0/24"
+        ],
+        "netname": "MIRALOGIC-NET ROSTELECOM-MNT EXTRIM-MNT",
+        "descr": "LLC KOMTEHCENTR FTTB Customers Yekaterinburg, Russian Federation",
+        "country": "RU",
+        "org": "ORG-EP3-RIPE"
+    },
+    {
+        "inetnum": [
+            "94.31.172.0/24"
+        ],
+        "netname": "MIRALOGIC-NET ROSTELECOM-MNT EXTRIM-MNT",
+        "descr": "LLC KOMTEHCENTR FTTB Customers Yekaterinburg, Russian Federation",
+        "country": "RU",
+        "org": "ORG-EP3-RIPE"
+    },
+    {
+        "inetnum": [
+            "77.83.152.0/24"
+        ],
+        "netname": "BaikalWestCom ru-bwc-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-BL454-RIPE"
+    },
+    {
+        "inetnum": [
+            "77.83.153.0/24"
+        ],
+        "netname": "BaikalWestCom ru-bwc-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-BL454-RIPE"
+    },
+    {
+        "inetnum": [
+            "77.83.154.0/24"
+        ],
+        "netname": "BaikalWestCom ru-bwc-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-BL454-RIPE"
+    },
+    {
+        "inetnum": [
+            "77.83.155.0/24"
+        ],
+        "netname": "BaikalWestCom ru-bwc-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-BL454-RIPE"
+    },
+    {
+        "inetnum": [
+            "168.113.160.0/24"
+        ],
+        "netname": "IDECO lir-ru-techrush-1-MNT RIPE-NCC-END-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-IL968-RIPE"
+    },
+    {
+        "inetnum": [
+            "168.113.161.0/24"
+        ],
+        "netname": "RU-AZNET lir-ru-techrush-1-MNT RIPE-NCC-END-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-AZ78-RIPE"
+    },
+    {
+        "inetnum": [
+            "82.142.162.112/29"
+        ],
+        "netname": "RU-VIMPELCOM-MSK-ENDZHELS-END-KOMPANI AS3216-MNT",
+        "descr": "ID-7066715, 1C-22589954",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "138.249.137.0/24"
+        ],
+        "netname": "RU-AB-20261123 IP-RIPE",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-AB418-RIPE"
+    },
+    {
+        "inetnum": [
+            "138.249.134.0/24"
+        ],
+        "netname": "RU-AB-20261123 IP-RIPE",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-AB418-RIPE"
+    },
+    {
+        "inetnum": [
+            "138.249.157.0/24"
+        ],
+        "netname": "RU-AB-20261123 IP-RIPE",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-AB418-RIPE"
+    },
+    {
+        "inetnum": [
+            "138.249.108.0/24"
+        ],
+        "netname": "RU-AB-20261123 IP-RIPE",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-AB418-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.42.64.0/20"
+        ],
+        "netname": "LESIS-GROUP-NET KSTV-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-LL587-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.42.80.0/20"
+        ],
+        "netname": "LESIS-GROUP-NET KSTV-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-LL587-RIPE"
+    },
+    {
+        "inetnum": [
+            "153.79.180.0/24"
+        ],
+        "netname": "RU-ESCROWTELECOM-19910923 RIPE-NCC-END-MNT IP-NOC-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-LT200-RIPE"
+    },
+    {
+        "inetnum": [
+            "153.79.181.0/24"
+        ],
+        "netname": "ORG-ISL101-RIPE AUXO-SHARED-MNT RIPE-NCC-END-MNT MEGAFON-RIPE-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-ISL101-RIPE"
+    },
+    {
+        "inetnum": [
+            "171.22.237.0/24"
+        ],
+        "netname": "RU-SERVTECH-20261123 IP-RIPE",
+        "descr": "ServTech LLC",
+        "country": "RU",
+        "org": "ORG-SL776-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.92.143.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.92.160.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.92.161.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.92.162.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.15.179.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.15.184.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.15.185.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.15.186.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.15.187.0/24"
+        ],
+        "netname": "NetCrafters netcrafters-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NO63-RIPE"
+    },
+    {
+        "inetnum": [
+            "209.164.30.0/24"
+        ],
+        "netname": "INTERNETTELECOM INETTEL-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-ITL89-RIPE"
+    },
+    {
+        "inetnum": [
+            "178.178.124.0/24"
+        ],
+        "netname": "MF-MC-24112026 MF-FCURP-MNT MEGAFON-AUTO-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "213.170.223.0/24"
+        ],
+        "netname": "GIR_SER-NET proxy-six-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-GIR1-RIPE"
+    },
+    {
+        "inetnum": [
+            "89.19.59.0/24"
+        ],
+        "netname": "GIR_SER-NET proxy-six-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-GIR1-RIPE"
+    },
+    {
+        "inetnum": [
+            "89.19.58.0/24"
+        ],
+        "netname": "GIR_SER-NET proxy-six-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-GIR1-RIPE"
+    },
+    {
+        "inetnum": [
+            "195.208.189.0/24"
+        ],
+        "netname": "SMIT34 ROSNIIROS-MNT",
+        "descr": "40 let VLKSM st., 80, office 1 400080 Volgograd Russia",
+        "country": "RU",
+        "org": "ORG-LSIT1-RIPE"
+    },
+    {
+        "inetnum": [
+            "212.192.168.0/24"
+        ],
+        "netname": "SMIT34 ROSNIIROS-MNT",
+        "descr": "40 let VLKSM st., 80, office 1 400080 Volgograd Russia",
+        "country": "RU",
+        "org": "ORG-LSIT1-RIPE"
+    },
+    {
+        "inetnum": [
+            "46.166.248.0/22"
+        ],
+        "netname": "Truenetwork-Infrastructure TOMICA-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "46.166.252.0/24"
+        ],
+        "netname": "Truenetwork-Infrastructure TOMICA-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "212.192.228.0/24"
+        ],
+        "netname": "CIREX ROSNIIROS-MNT",
+        "descr": "Telecom-Birzha Petrovka st. 27 office 2 107031 Moscow Russia",
+        "country": "RU",
+        "org": "ORG-TL254-RIPE"
+    },
+    {
+        "inetnum": [
+            "207.89.16.0/24"
+        ],
+        "netname": "ORG-BA1845 LocalNCC-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-BA1845-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.18.78.0/24"
+        ],
+        "netname": "Hybrid-NET LIDERTELECOM-mnt",
+        "descr": "Hybrid LLC",
+        "country": "RU",
+        "org": "ORG-HL388-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.210/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.211/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.212/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.213/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.214/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.215/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.216/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.217/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.218/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.219/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.220/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.221/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.222/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.223/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.224/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.225/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.226/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.227/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.228/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.229/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.230/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.231/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.232/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.233/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.234/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.235/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.236/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.237/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.238/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.239/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.231.203.240/32"
+        ],
+        "netname": "Verkut-RU-NetWork GHOSTNET-MNT",
+        "descr": "Verkut - Russia, Moscow",
+        "country": "RU",
+        "org": "ORG-GG3-RIPE"
+    },
+    {
+        "inetnum": [
+            "188.43.60.0/24"
+        ],
+        "netname": "TTK-PTP-NET TRANSTELECOM-MNT",
+        "descr": "(999999) TransTeleCom, Moscow, Russia",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "153.80.254.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "153.80.255.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "91.197.183.0/24"
+        ],
+        "netname": "ORG-NSL14-RIPE MNT-SOFTVIDEO RIPE-NCC-END-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-NSL14-RIPE"
+    },
+    {
+        "inetnum": [
+            "31.177.75.0/24"
+        ],
+        "netname": "RU-REGRU-RC RUNIC-MNT REGRU-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-nrRL1-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.159.248.0/22"
+        ],
+        "netname": "RU-WEBDC-20191002 WEBDC-MNT RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-JD76-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.130.168.0/22"
+        ],
+        "netname": "RU-WEBDC-20190718 WEBDC-MNT RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-JD76-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.116.172.0/23"
+        ],
+        "netname": "RU-WEBDC-20191030 WEBDC-MNT RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-JD76-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.8.144.0/22"
+        ],
+        "netname": "RU-WEBDC-20190415 WEBDC-MNT RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-JD76-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.43.146.0/23"
+        ],
+        "netname": "RU-WEBDC-20191009 WEBDC-MNT RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-JD76-RIPE"
+    },
+    {
+        "inetnum": [
+            "209.164.31.0/24"
+        ],
+        "netname": "INTERNETTELECOM INETTEL-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-ITL89-RIPE"
+    },
+    {
+        "inetnum": [
+            "159.200.80.0/20"
+        ],
+        "netname": "RU-INTERSVYAZ-19930901 INTERSVYAS-MNT RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-IJ7-RIPE"
+    },
+    {
+        "inetnum": [
+            "136.234.88.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "136.234.89.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "136.234.90.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "136.234.91.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "136.234.92.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "136.234.93.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "136.234.94.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "136.234.95.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "201.8.88.0/24"
+        ],
+        "netname": "DLine interlir-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-DML19-RIPE"
+    },
+    {
+        "inetnum": [
+            "153.52.77.0/24"
+        ],
+        "netname": "Vector interlir-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "209.161.106.0/24"
+        ],
+        "netname": "Global-Communications-LLC interlir-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "62.76.134.0/24"
+        ],
+        "netname": "POLYTECH ROSNIIROS-MNT",
+        "descr": "Polytechnic Museum",
+        "country": "RU",
+        "org": "ORG-PM295-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.235.199.0/24"
+        ],
+        "netname": "InterLIR-Marketplace interlir-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "45.93.62.0/23"
+        ],
+        "netname": "VIVA ru-yurydolin-1-mnt WST-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "171.22.238.0/24"
+        ],
+        "netname": "RU-OBLAKA-20261126 IP-RIPE",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-LL544-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.93.214.0/24"
+        ],
+        "netname": "net-20261126 proxy-six-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-DA1445-RIPE"
+    },
+    {
+        "inetnum": [
+            "82.198.12.0/22"
+        ],
+        "netname": "RU-LLCSMARTAPE-20031114 mnt-ru-llcsmartape-1 RIPE-NCC-HM-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-LSA101-RIPE"
+    },
+    {
+        "inetnum": [
+            "82.198.0.0/21",
+            "82.198.8.0/22"
+        ],
+        "netname": "RU-SATGATE-20031114 RIPE-NCC-HM-MNT SATGATE-MNT",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-SN6-RIPE"
+    },
+    {
+        "inetnum": [
+            "31.57.19.0/24"
+        ],
+        "netname": "RocketCloud GOLD-MNT lir-ae-goldip-1-MNT",
+        "descr": "RocketCloud.ru",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "217.60.17.0/24"
+        ],
+        "netname": "RocketCloud GOLD-MNT lir-ae-goldip-1-MNT",
+        "descr": "RocketCloud.ru",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "37.235.152.0/24"
+        ],
+        "netname": "ASTRA-NETWORKS-LTD interlir-mnt",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "45.67.35.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "185.231.206.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "185.231.207.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.57.138.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.4.49.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.4.51.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "141.98.168.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "141.98.169.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.252.22.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.252.23.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "92.119.200.0/23"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "92.119.202.0/23"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.87.153.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.87.154.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.87.155.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.89.54.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.89.55.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.116.190.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.116.191.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "81.177.212.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "81.177.213.0/24"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "84.21.164.0/23"
+        ],
+        "netname": "TELECOMSERVICEVRN v_stafutin",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "84.21.166.0/23"
+        ],
+        "netname": "TELECOMSERVICEVRN v_stafutin",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "194.5.60.0/24"
+        ],
+        "netname": "TELECOMSERVICEVRN v_stafutin",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "194.5.61.0/24"
+        ],
+        "netname": "TELECOMSERVICEVRN v_stafutin",
+        "descr": "",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "185.212.117.0/25"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "185.212.117.128/25"
+        ],
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "descr": "",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "136.234.44.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "136.234.45.0/24"
+        ],
+        "netname": "SELECTEL-NET MNT-SELECTEL",
+        "descr": "Selectel Network",
         "country": "RU",
         "org": ""
     }
