@@ -1,5 +1,5 @@
 # IPSet blacklist configuration
-# Last updated: 2026-12-02 00:56:18 UTC
+# Last updated: 2026-12-03 06:03:57 UTC
 #
 # Usage:
 #   1. Load the ipset:
@@ -14,7 +14,7 @@
 #      ipset destroy rkn-collaborants-v4
 #
 
-create rkn-collaborants-v4 hash:net family inet hashsize 1024 maxelem 1162
+create rkn-collaborants-v4 hash:net family inet hashsize 1024 maxelem 1164
 add rkn-collaborants-v4 103.76.52.0/22
 add rkn-collaborants-v4 109.120.180.0/22
 add rkn-collaborants-v4 109.120.188.0/22
@@ -357,6 +357,7 @@ add rkn-collaborants-v4 5.181.61.0/24
 add rkn-collaborants-v4 5.181.63.0/24
 add rkn-collaborants-v4 5.188.140.0/22
 add rkn-collaborants-v4 5.189.216.0/24
+add rkn-collaborants-v4 5.189.217.0/24
 add rkn-collaborants-v4 5.255.192.0/18
 add rkn-collaborants-v4 5.255.197.0/24
 add rkn-collaborants-v4 5.255.205.0/24
