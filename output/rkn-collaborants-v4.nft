@@ -1,6 +1,6 @@
 # nftables blacklist
-# Generated: 2026-12-03 06:03:57 UTC
-# IPv4: 315, IPv6: 0
+# Generated: 2026-12-04 14:14:57 UTC
+# IPv4: 317, IPv6: 0
 #
 # Usage: sudo nft -f <this-file>
 #   sudo nft add chain inet filter input '{ type filter hook input priority 0; policy accept; }'
@@ -193,7 +193,9 @@ table inet filter {
             153.51.32.0/19,
             153.51.96.0/19,
             153.51.160.0/19,
+            154.86.123.0/24,
             154.90.70.0/23,
+            154.200.0.0/24,
             155.212.192.0/20,
             157.22.224.0/22,
             158.160.0.0/16,
