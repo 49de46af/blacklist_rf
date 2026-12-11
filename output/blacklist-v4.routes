@@ -1,5 +1,5 @@
 # Linux routes blackhole (IPv4)
-# Last updated: 2026-12-10 21:49:52 UTC
+# Last updated: 2026-12-11 22:47:04 UTC
 #
 # Apply: sudo sh blacklist-v4.routes
 #
@@ -969,6 +969,7 @@ ip route replace 91.219.192.0/22 via 127.0.0.1 dev lo onlink
 ip route replace 91.226.250.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 91.227.32.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 91.231.132.0/22 via 127.0.0.1 dev lo onlink
+ip route replace 91.231.133.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 91.237.76.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 92.101.253.152/29 via 127.0.0.1 dev lo onlink
 ip route replace 92.101.253.96/29 via 127.0.0.1 dev lo onlink
