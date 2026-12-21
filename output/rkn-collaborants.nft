@@ -1,5 +1,5 @@
 # nftables blacklist
-# Generated: 2026-12-20 11:33:17 UTC
+# Generated: 2026-12-21 14:02:38 UTC
 # IPv4: 320, IPv6: 33
 #
 # Usage: sudo nft -f <this-file>
