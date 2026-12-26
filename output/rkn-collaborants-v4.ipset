@@ -1,5 +1,5 @@
 # IPSet blacklist configuration
-# Last updated: 2026-12-25 12:59:40 UTC
+# Last updated: 2026-12-26 12:20:53 UTC
 #
 # Usage:
 #   1. Load the ipset:
@@ -14,14 +14,16 @@
 #      ipset destroy rkn-collaborants-v4
 #
 
-create rkn-collaborants-v4 hash:net family inet hashsize 1024 maxelem 1226
+create rkn-collaborants-v4 hash:net family inet hashsize 1024 maxelem 1204
 add rkn-collaborants-v4 103.76.52.0/22
 add rkn-collaborants-v4 109.120.180.0/22
 add rkn-collaborants-v4 109.120.188.0/22
 add rkn-collaborants-v4 109.207.0.0/20
+add rkn-collaborants-v4 109.207.0.0/24
 add rkn-collaborants-v4 109.207.1.0/24
 add rkn-collaborants-v4 109.207.10.0/23
 add rkn-collaborants-v4 109.207.2.0/24
+add rkn-collaborants-v4 109.207.3.0/24
 add rkn-collaborants-v4 109.207.8.0/24
 add rkn-collaborants-v4 109.207.9.0/24
 add rkn-collaborants-v4 111.88.144.0/20
@@ -47,6 +49,7 @@ add rkn-collaborants-v4 146.185.208.0/22
 add rkn-collaborants-v4 146.185.240.0/22
 add rkn-collaborants-v4 153.51.160.0/19
 add rkn-collaborants-v4 153.51.32.0/19
+add rkn-collaborants-v4 153.51.40.0/22
 add rkn-collaborants-v4 153.51.96.0/19
 add rkn-collaborants-v4 153.51.96.0/23
 add rkn-collaborants-v4 154.200.0.0/24
@@ -183,7 +186,6 @@ add rkn-collaborants-v4 185.52.73.0/24
 add rkn-collaborants-v4 185.52.74.0/24
 add rkn-collaborants-v4 185.52.75.0/24
 add rkn-collaborants-v4 185.6.244.0/22
-add rkn-collaborants-v4 185.62.100.0/24
 add rkn-collaborants-v4 185.62.200.0/23
 add rkn-collaborants-v4 185.62.202.0/24
 add rkn-collaborants-v4 185.73.192.0/22
@@ -257,7 +259,6 @@ add rkn-collaborants-v4 195.239.64.0/24
 add rkn-collaborants-v4 195.242.82.0/23
 add rkn-collaborants-v4 195.242.82.0/24
 add rkn-collaborants-v4 195.242.83.0/24
-add rkn-collaborants-v4 195.246.246.0/24
 add rkn-collaborants-v4 195.248.69.0/24
 add rkn-collaborants-v4 195.34.20.0/23
 add rkn-collaborants-v4 195.43.144.0/24
@@ -333,8 +334,6 @@ add rkn-collaborants-v4 31.131.142.0/24
 add rkn-collaborants-v4 31.131.143.0/24
 add rkn-collaborants-v4 31.148.205.0/24
 add rkn-collaborants-v4 31.177.104.0/22
-add rkn-collaborants-v4 31.184.228.0/24
-add rkn-collaborants-v4 31.184.229.0/24
 add rkn-collaborants-v4 31.44.8.0/21
 add rkn-collaborants-v4 31.44.9.0/24
 add rkn-collaborants-v4 37.139.32.0/22
@@ -343,7 +342,6 @@ add rkn-collaborants-v4 37.140.128.0/18
 add rkn-collaborants-v4 37.230.168.0/23
 add rkn-collaborants-v4 37.230.172.0/22
 add rkn-collaborants-v4 37.9.112.0/24
-add rkn-collaborants-v4 37.9.51.0/24
 add rkn-collaborants-v4 37.9.64.0/18
 add rkn-collaborants-v4 37.9.64.0/24
 add rkn-collaborants-v4 37.9.75.0/24
@@ -358,7 +356,6 @@ add rkn-collaborants-v4 45.137.115.0/24
 add rkn-collaborants-v4 45.138.0.0/24
 add rkn-collaborants-v4 45.148.65.0/24
 add rkn-collaborants-v4 45.84.128.0/22
-add rkn-collaborants-v4 46.161.43.0/24
 add rkn-collaborants-v4 46.21.244.0/22
 add rkn-collaborants-v4 46.226.122.0/24
 add rkn-collaborants-v4 46.243.210.0/23
@@ -369,8 +366,6 @@ add rkn-collaborants-v4 5.181.60.0/22
 add rkn-collaborants-v4 5.181.61.0/24
 add rkn-collaborants-v4 5.181.63.0/24
 add rkn-collaborants-v4 5.188.140.0/22
-add rkn-collaborants-v4 5.189.216.0/24
-add rkn-collaborants-v4 5.189.217.0/24
 add rkn-collaborants-v4 5.255.192.0/18
 add rkn-collaborants-v4 5.255.197.0/24
 add rkn-collaborants-v4 5.255.205.0/24
@@ -401,11 +396,6 @@ add rkn-collaborants-v4 51.250.54.0/23
 add rkn-collaborants-v4 62.217.160.0/20
 add rkn-collaborants-v4 62.76.11.0/24
 add rkn-collaborants-v4 62.84.112.0/20
-add rkn-collaborants-v4 77.220.216.0/24
-add rkn-collaborants-v4 77.220.218.0/24
-add rkn-collaborants-v4 77.220.220.0/24
-add rkn-collaborants-v4 77.220.221.0/24
-add rkn-collaborants-v4 77.220.223.0/24
 add rkn-collaborants-v4 77.88.0.0/18
 add rkn-collaborants-v4 77.88.12.0/23
 add rkn-collaborants-v4 77.88.44.0/24
@@ -493,7 +483,6 @@ add rkn-collaborants-v4 89.223.6.0/23
 add rkn-collaborants-v4 89.223.9.0/24
 add rkn-collaborants-v4 89.232.188.0/24
 add rkn-collaborants-v4 89.232.189.0/24
-add rkn-collaborants-v4 89.248.230.0/24
 add rkn-collaborants-v4 90.156.148.0/22
 add rkn-collaborants-v4 90.156.151.0/24
 add rkn-collaborants-v4 90.156.212.0/22
