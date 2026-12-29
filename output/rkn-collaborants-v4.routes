@@ -1,5 +1,5 @@
 # Linux routes blackhole (IPv4)
-# Last updated: 2026-12-28 15:25:18 UTC
+# Last updated: 2026-12-29 14:26:55 UTC
 #
 # Apply: sudo sh rkn-collaborants-v4.routes
 #
@@ -77,7 +77,6 @@ ip route replace 176.114.124.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 176.114.125.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 176.119.16.0/21 via 127.0.0.1 dev lo onlink
 ip route replace 176.123.176.0/22 via 127.0.0.1 dev lo onlink
-ip route replace 177.122.195.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 178.130.128.0/23 via 127.0.0.1 dev lo onlink
 ip route replace 178.130.128.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 178.130.129.0/24 via 127.0.0.1 dev lo onlink
@@ -188,7 +187,6 @@ ip route replace 185.89.12.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 185.89.14.0/23 via 127.0.0.1 dev lo onlink
 ip route replace 185.89.14.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 185.89.15.0/24 via 127.0.0.1 dev lo onlink
-ip route replace 187.98.210.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 188.130.171.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 188.64.128.0/21 via 127.0.0.1 dev lo onlink
 ip route replace 188.72.103.0/24 via 127.0.0.1 dev lo onlink
@@ -446,6 +444,7 @@ ip route replace 84.252.160.0/20 via 127.0.0.1 dev lo onlink
 ip route replace 84.252.160.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 85.112.98.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 85.142.115.0/24 via 127.0.0.1 dev lo onlink
+ip route replace 85.142.251.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 85.158.185.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 85.192.32.0/22 via 127.0.0.1 dev lo onlink
 ip route replace 85.198.107.0/24 via 127.0.0.1 dev lo onlink

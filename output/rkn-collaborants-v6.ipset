@@ -1,5 +1,5 @@
 # IPSet blacklist configuration
-# Last updated: 2026-12-28 15:25:18 UTC
+# Last updated: 2026-12-29 14:26:55 UTC
 #
 # Usage:
 #   1. Load the ipset:
@@ -14,7 +14,7 @@
 #      ipset destroy rkn-collaborants-v6
 #
 
-create rkn-collaborants-v6 hash:net family inet6 hashsize 1024 maxelem 148
+create rkn-collaborants-v6 hash:net family inet6 hashsize 1024 maxelem 150
 add rkn-collaborants-v6 2001:678:384::/48
 add rkn-collaborants-v6 2001:67c:28bc::/48
 add rkn-collaborants-v6 2a00:1148::/29
@@ -72,6 +72,7 @@ add rkn-collaborants-v6 2a03:720:70::/48
 add rkn-collaborants-v6 2a03:720:8::/48
 add rkn-collaborants-v6 2a03:720:9::/48
 add rkn-collaborants-v6 2a03:720::/32
+add rkn-collaborants-v6 2a03:720:face::/48
 add rkn-collaborants-v6 2a07:a600::/29
 add rkn-collaborants-v6 2a07:aa40:20::/44
 add rkn-collaborants-v6 2a0b:1440::/32

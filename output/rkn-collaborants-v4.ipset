@@ -1,5 +1,5 @@
 # IPSet blacklist configuration
-# Last updated: 2026-12-28 15:25:18 UTC
+# Last updated: 2026-12-29 14:26:55 UTC
 #
 # Usage:
 #   1. Load the ipset:
@@ -14,7 +14,7 @@
 #      ipset destroy rkn-collaborants-v4
 #
 
-create rkn-collaborants-v4 hash:net family inet hashsize 1024 maxelem 1232
+create rkn-collaborants-v4 hash:net family inet hashsize 1024 maxelem 1230
 add rkn-collaborants-v4 103.76.52.0/22
 add rkn-collaborants-v4 109.120.180.0/22
 add rkn-collaborants-v4 109.120.188.0/22
@@ -88,7 +88,6 @@ add rkn-collaborants-v4 176.114.124.0/24
 add rkn-collaborants-v4 176.114.125.0/24
 add rkn-collaborants-v4 176.119.16.0/21
 add rkn-collaborants-v4 176.123.176.0/22
-add rkn-collaborants-v4 177.122.195.0/24
 add rkn-collaborants-v4 178.130.128.0/23
 add rkn-collaborants-v4 178.130.128.0/24
 add rkn-collaborants-v4 178.130.129.0/24
@@ -199,7 +198,6 @@ add rkn-collaborants-v4 185.89.12.0/24
 add rkn-collaborants-v4 185.89.14.0/23
 add rkn-collaborants-v4 185.89.14.0/24
 add rkn-collaborants-v4 185.89.15.0/24
-add rkn-collaborants-v4 187.98.210.0/24
 add rkn-collaborants-v4 188.130.171.0/24
 add rkn-collaborants-v4 188.64.128.0/21
 add rkn-collaborants-v4 188.72.103.0/24
@@ -457,6 +455,7 @@ add rkn-collaborants-v4 84.252.160.0/20
 add rkn-collaborants-v4 84.252.160.0/24
 add rkn-collaborants-v4 85.112.98.0/24
 add rkn-collaborants-v4 85.142.115.0/24
+add rkn-collaborants-v4 85.142.251.0/24
 add rkn-collaborants-v4 85.158.185.0/24
 add rkn-collaborants-v4 85.192.32.0/22
 add rkn-collaborants-v4 85.198.107.0/24
