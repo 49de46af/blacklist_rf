@@ -1,5 +1,5 @@
 # Linux routes blackhole (IPv4)
-# Last updated: 2026-12-31 13:52:53 UTC
+# Last updated: 2027-01-01 14:24:30 UTC
 #
 # Apply: sudo sh rkn-collaborants-v4.routes
 #
@@ -361,7 +361,6 @@ ip route replace 5.181.61.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 5.181.63.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 5.188.140.0/22 via 127.0.0.1 dev lo onlink
 ip route replace 5.189.216.0/24 via 127.0.0.1 dev lo onlink
-ip route replace 5.189.217.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 5.255.192.0/18 via 127.0.0.1 dev lo onlink
 ip route replace 5.255.197.0/24 via 127.0.0.1 dev lo onlink
 ip route replace 5.255.205.0/24 via 127.0.0.1 dev lo onlink
